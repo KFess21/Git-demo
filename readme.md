@@ -15,6 +15,7 @@ git branch
 git checkout -b <new-Branch-name> -- makes a new branch 
 git checkout <branch-name> -- moves to that branch 
 git remote add origin <url>-- for connecting to repo 
+git push origin <name of branch>-- used to push to origin/ github
 
 ## common workflows
 
