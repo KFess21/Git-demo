@@ -14,6 +14,7 @@ clear --- clear
 git branch
 git checkout -b <new-Branch-name> -- makes a new branch 
 git checkout <branch-name> -- moves to that branch 
+git remote add origin <url>-- for connecting to repo 
 
 ## common workflows
 
@@ -30,3 +31,5 @@ Branchs:
 - Feature-Branch
     - Do the major dev here
 
+## Contributors 
+-Keagan Fessler
